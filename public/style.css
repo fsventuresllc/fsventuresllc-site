@@ -711,6 +711,81 @@ address {
   }
 }
 
+/* ---------- team (home, cs-team-bios-portraits) ---------- */
+
+ul.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-card {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--space-6);
+  box-shadow: var(--shadow);
+}
+
+.team-card .portrait,
+.team-card .portrait img {
+  display: block;
+  width: 140px;
+  height: 140px;
+}
+
+.team-card .portrait img {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--sun);
+  background: var(--navy);
+}
+
+.team-card h3 {
+  margin: 0;
+}
+
+.team-card .team-title {
+  margin: var(--space-1) 0 var(--space-3);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.team-card p {
+  color: var(--ink-soft);
+}
+
+.team-card p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 860px) {
+  ul.team-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .team-card {
+    grid-template-columns: 1fr;
+    padding: var(--space-5);
+  }
+
+  .team-card .portrait,
+  .team-card .portrait img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
 /* ---------- facts (contact page, home company section) ---------- */
 
 dl.facts {

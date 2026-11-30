@@ -280,3 +280,48 @@ test('no page advertises an unlaunched product', () => {
     assert.doesNotMatch(siteFile(name), /coming soon|launching soon/i, name);
   }
 });
+
+// cs-team-bios-portraits (Michael, 2026-11-30 standup): the home Team section carries the two
+// approved bios word for word and the handed-over illustrated portraits (SVG, PNG fallback).
+const TEAM = [
+  {
+    first: 'Michael',
+    name: 'Michael Schnapf',
+    title: 'Co-Founder',
+    file: 'michael',
+    bio: 'Michael is a CEO, CTO and operating executive who has led commerce and marketplace businesses supporting more than $1 billion in annual sales. His career includes a management buyout from Alibaba, six exits and more than 30 acquisitions. At F&amp;S Ventures he oversees how each product is built and launched.',
+  },
+  {
+    first: 'Todd',
+    name: 'Todd Frostad',
+    title: 'Co-Founder',
+    file: 'todd',
+    bio: 'Todd has started and led companies across e-commerce, media and technology. He was the first employee of Digital River, which went public in 1998, and co-founded WeatherNation, a 24/7 national weather channel. At F&amp;S Ventures he leads idea flow and growth after launch.',
+  },
+];
+
+test('the home Team section shows both approved bios and portraits', () => {
+  const html = siteFile('index.html');
+  const section = html.match(/<section id="team"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(section, 'home page has a #team section');
+  assert.equal((section.match(/<li class="team-card">/g) || []).length, TEAM.length);
+  for (const p of TEAM) {
+    assert.ok(section.includes(`<h3>${p.name}</h3>`), p.name);
+    assert.ok(section.includes(`<p class="team-title">${p.title}</p>`), `${p.name} title`);
+    assert.ok(section.includes(`<p>${p.bio}</p>`), `${p.name} bio is verbatim`);
+    assert.ok(section.includes(`<source srcset="/assets/team/${p.file}.svg" type="image/svg+xml">`), `${p.name} svg`);
+    assert.match(section, new RegExp(`<img src="/assets/team/${p.file}\\.png"[^>]* alt="Illustrated portrait of ${p.first}">`), `${p.name} png + alt`);
+  }
+});
+
+test('team portraits exist, the SVGs are self-contained and the PNG fallbacks are downscaled', () => {
+  for (const p of TEAM) {
+    const svg = readFileSync(join(realPages, 'assets', 'team', `${p.file}.svg`), 'utf8');
+    assert.doesNotMatch(svg, /<script|<style|style=|<image|href="http|xlink:href/i, `${p.file}.svg`);
+    const png = readFileSync(join(realPages, 'assets', 'team', `${p.file}.png`));
+    assert.equal(png.subarray(1, 4).toString('latin1'), 'PNG', `${p.file}.png`);
+    const width = png.readUInt32BE(16);
+    assert.ok(width >= 320 && width <= 640, `${p.file}.png is ${width}px wide`);
+    assert.ok(png.length < 250_000, `${p.file}.png is ${png.length} bytes`);
+  }
+});

@@ -98,3 +98,11 @@ presentation attributes only (no `<style>`, no external refs) so the CSP holds, 
 Colour, type and spacing tokens live at the top of `public/style.css` (contrast ratios noted beside
 them). The header is a CSS-only menu (no script under the CSP). Illustrations are self-hosted SVGs in
 `public/assets/` (`hero.svg`, `logo-mark.svg`, `stickers/`).
+
+## Team (cs-team-bios-portraits)
+
+The home page's `#team` section shows the two co-founders. The bios are approved word for word
+(Michael, 2026-11-30 standup); `sync-partials.test.mjs` holds the exact text, so a change to a bio is a
+deliberate edit of both. Portraits are the handed-over illustrations in `public/assets/team/`: the SVG
+(byte-identical to the original, which carries its C2PA content credential) through `<picture>`, with a
+480px PNG fallback. Alt text is "Illustrated portrait of <first name>".
