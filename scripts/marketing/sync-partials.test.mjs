@@ -325,3 +325,17 @@ test('team portraits exist, the SVGs are self-contained and the PNG fallbacks ar
     assert.ok(png.length < 250_000, `${p.file}.png is ${png.length} bytes`);
   }
 });
+
+// Favicon set (Michael 2026-12-03): Google Search shows an icon only from a fetchable file, never a data: URI.
+test('every page declares the favicon set as real files', () => {
+  const dir = new URL('../../public/', import.meta.url);
+  for (const f of readdirSync(dir).filter((n) => n.endsWith('.html'))) {
+    const html = readFileSync(new URL(f, dir), 'utf8');
+    assert.ok(html.includes('<link rel="icon" href="/favicon.ico" sizes="48x48">'), `${f}: favicon.ico link`);
+    assert.ok(html.includes('<link rel="apple-touch-icon" href="/apple-touch-icon.png">'), `${f}: apple-touch-icon link`);
+    assert.ok(!/rel="(shortcut )?icon"[^>]*href="data:/i.test(html), `${f}: no data: URI icon`);
+  }
+  for (const f of ['favicon.ico', 'favicon.svg', 'favicon-48.png', 'favicon-192.png', 'apple-touch-icon.png']) {
+    assert.ok(existsSync(new URL(f, dir)), `public/${f} exists`);
+  }
+});
