@@ -262,6 +262,7 @@ header.site-header {
 /* Current page: the header is one shared partial, so each page names itself on <body>. */
 body[data-page="home"] .site-nav a[href="/"],
 body[data-page="portfolio"] .site-nav a[href="/portfolio.html"],
+body[data-page="company"] .site-nav a[href="/company.html"],
 body[data-page="contact"] .site-nav a[href="/contact.html"] {
   color: var(--primary);
   background: var(--primary-tint);
