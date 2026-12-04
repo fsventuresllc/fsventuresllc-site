@@ -300,10 +300,15 @@ const TEAM = [
   },
 ];
 
-test('the home Team section shows both approved bios and portraits', () => {
-  const html = siteFile('index.html');
+test('the home page no longer carries the Team section (Michael, 2026-12-03: team lives on /company.html)', () => {
+  assert.doesNotMatch(siteFile('index.html'), /<section id="team"/);
+  assert.match(siteFile('index.html'), /<a href="\/company\.html">Company<\/a>/, 'nav links to the company page');
+});
+
+test('the Company page shows both approved bios and portraits', () => {
+  const html = siteFile('company.html');
   const section = html.match(/<section id="team"[\s\S]*?<\/section>/)?.[0];
-  assert.ok(section, 'home page has a #team section');
+  assert.ok(section, 'company page has a #team section');
   assert.equal((section.match(/<li class="team-card">/g) || []).length, TEAM.length);
   for (const p of TEAM) {
     assert.ok(section.includes(`<h3>${p.name}</h3>`), p.name);
