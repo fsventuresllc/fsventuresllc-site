@@ -30,20 +30,6 @@
       "sticker": "/assets/stickers/sprinklerly.svg"
     },
     {
-      "slug": "grantclose",
-      "name": "GrantClose",
-      "blurb": "Post-award grant tracking for small nonprofits: every reporting deadline with an owner, the evidence beside it, and a closeout packet at the end.",
-      "url": "https://grantclose.com",
-      "description": "For the executive director, development lead or program manager at a small nonprofit holding restricted grants. The reporting schedule usually lives in a PDF in someone's inbox. GrantClose reads the award letter, lets you confirm the schedule it contains, gives every deadline an owner with the evidence beside it, and exports a closeout packet when the award ends.",
-      "highlights": [
-        "Finds the reports and dates in an award letter and shows the sentence each came from",
-        "Email reminders at 30, 14, 7, 1 and 0 days before each due date",
-        "Free for one active award, with every feature included"
-      ],
-      "screenshot": "/assets/portfolio/grantclose.webp",
-      "sticker": "/assets/stickers/grantclose.svg"
-    },
-    {
       "slug": "gigdriverprofit",
       "name": "GigDriverProfit",
       "blurb": "Shows Android gig-delivery drivers the true profit per hour of each offer the moment it arrives.",
@@ -112,6 +98,20 @@
       ],
       "screenshot": "/assets/portfolio/studio-mindbody-qbo-csv.webp",
       "sticker": "/assets/stickers/studio-mindbody-qbo-csv.svg"
+    },
+    {
+      "slug": "grantclose",
+      "name": "GrantClose",
+      "blurb": "Post-award grant tracking for small nonprofits: every reporting deadline with an owner, the evidence beside it, and a closeout packet at the end.",
+      "url": "https://grantclose.com",
+      "description": "For the executive director, development lead or program manager at a small nonprofit holding restricted grants. The reporting schedule usually lives in a PDF in someone's inbox. GrantClose reads the award letter, lets you confirm the schedule it contains, gives every deadline an owner with the evidence beside it, and exports a closeout packet when the award ends.",
+      "highlights": [
+        "Finds the reports and dates in an award letter and shows the sentence each came from",
+        "Email reminders at 30, 14, 7, 1 and 0 days before each due date",
+        "Free for one active award, with every feature included"
+      ],
+      "screenshot": "/assets/portfolio/grantclose.webp",
+      "sticker": "/assets/stickers/grantclose.svg"
     }
   ]
 }
