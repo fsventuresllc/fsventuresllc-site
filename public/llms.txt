@@ -6,12 +6,12 @@
 
 - [LedgerMedic](https://ledgermedic.com): Finds and fixes costly QuickBooks Online errors, such as stuck Undeposited Funds and customer payments counted twice.
 - [Sprinklerly](https://sprinklerly.com): Operations software for irrigation and sprinkler contractors: scheduling, dispatch, routes, work orders and backflow compliance.
-- [GrantClose](https://grantclose.com): Post-award grant tracking for small nonprofits: every reporting deadline with an owner, the evidence beside it, and a closeout packet at the end.
 - [GigDriverProfit](https://gigdriverprofit.com): Shows Android gig-delivery drivers the true profit per hour of each offer the moment it arrives.
 - [SPCC Plan Builder](https://spccbuilder.com): Tells small facilities whether the EPA's SPCC rule applies to them, then builds a self-certified Tier I plan with review reminders.
 - [Condo Records Portal](https://condorecordsportal.com): An official-records portal for Florida condo associations, with the posting checklist and request deadlines the statute requires.
 - [Daycare Handbook and Contract Builder](https://homedaycarecontract.com): Builds a home daycare's parent handbook and enrollment contract from the provider's own answers, and lets parents read and sign them online.
 - [Studio Month-End](https://studiomonthend.com): Turns a fitness studio's monthly sales export into one balanced journal entry file for QuickBooks Online, with a tie-out report.
+- [GrantClose](https://grantclose.com): Post-award grant tracking for small nonprofits: every reporting deadline with an owner, the evidence beside it, and a closeout packet at the end.
 ## Company
 
 - [About](https://fsventuresllc.com/): who we are and what we have shipped
