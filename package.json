@@ -5,6 +5,6 @@
     "api"
   ],
   "devDependencies": {
-    "audit-ci": "7.1.0"
+    "audit-ci": "7.1.1"
   }
 }
