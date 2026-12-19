@@ -29,7 +29,7 @@ concurrency:
 jobs:
   dependabot-policy:
     if: github.event.pull_request.user.login == 'dependabot[bot]'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.CI_RUNS_ON || 'ubuntu-latest' }}
     timeout-minutes: 8
     permissions:
       contents: write # gh pr merge --auto (only when required checks exist)
