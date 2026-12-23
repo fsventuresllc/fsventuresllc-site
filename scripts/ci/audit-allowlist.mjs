@@ -81,12 +81,14 @@ export function allowlistProblems(doc, now) {
 
 /**
  * The audit-ci config the allowlist implies. Thresholds are fixed: high and critical fail.
+ * audit-ci.json is GENERATED: do not edit it by hand (--write; the drift check catches it). The file carries only
+ * keys audit-ci itself knows: 7.1.1 refuses any other ("Unknown argument: _generated", exit 1), which kept every
+ * grouped Dependabot PR holding that bump red.
  * @param {{ entries: { id: string }[] }} doc
  */
 export function buildAuditCiConfig(doc) {
   return {
     $schema: "https://github.com/IBM/audit-ci/raw/main/docs/schema.json",
-    _generated: `GENERATED from ${ALLOWLIST_PATH} by scripts/ci/audit-allowlist.mjs --write (tw-027). Do not edit by hand; reasons, owners and expiry dates live there.`,
     high: true,
     critical: true,
     allowlist: doc.entries.map((e) => e.id),

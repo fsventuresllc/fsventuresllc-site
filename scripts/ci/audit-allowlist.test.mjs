@@ -71,6 +71,8 @@ test("audit-ci.json is generated with high + critical and the ids, and drift fai
   assert.equal(config.high, true);
   assert.equal(config.critical, true);
   assert.deepEqual(config.allowlist, ["GHSA-ggr8-5vv4-36mx", "CVE-2026-0001"]);
+  // audit-ci 7.1.1 exits 1 on a key it does not know, so nothing but its own options goes in the file.
+  assert.deepEqual(Object.keys(config), ["$schema", "high", "critical", "allowlist"]);
   const allowlistText = JSON.stringify(d);
   assert.deepEqual(checkProblems({ allowlistText, auditCiText: serialise(config), now: NOW }), []);
   const stale = serialise({ ...config, allowlist: ["GHSA-ggr8-5vv4-36mx"] });
