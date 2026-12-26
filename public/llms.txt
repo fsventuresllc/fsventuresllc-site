@@ -12,6 +12,7 @@
 - [Daycare Handbook and Contract Builder](https://homedaycarecontract.com): Builds a home daycare's parent handbook and enrollment contract from the provider's own answers, and lets parents read and sign them online.
 - [Studio Month-End](https://studiomonthend.com): Turns a fitness studio's monthly sales export into one balanced journal entry file for QuickBooks Online, with a tie-out report.
 - [GrantClose](https://grantclose.com): Post-award grant tracking for small nonprofits: every reporting deadline with an owner, the evidence beside it, and a closeout packet at the end.
+- [Oyster Scout](https://oysterscout.com): A free guide and log for raw oysters: look one up, rate it from 1 to 5 pearls, and see what raw bars have on.
 ## Company
 
 - [About](https://fsventuresllc.com/): who we are and what we have shipped

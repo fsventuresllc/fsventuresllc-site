@@ -112,6 +112,20 @@
       ],
       "screenshot": "/assets/portfolio/grantclose.webp",
       "sticker": "/assets/stickers/grantclose.svg"
+    },
+    {
+      "slug": "oyster-checkin",
+      "name": "Oyster Scout",
+      "blurb": "A free guide and log for raw oysters: look one up, rate it from 1 to 5 pearls, and see what raw bars have on.",
+      "url": "https://oysterscout.com",
+      "description": "For people who love oysters but can't remember which one they liked last time. Oyster Scout says where an oyster is from and how it tastes, and keeps a log of what you ate, where, and what it cost. Raw bars can use it to post and schedule their oyster list.",
+      "highlights": [
+        "Look up oysters by name, region or species",
+        "Rate flavor, texture, freshness and value in pearls",
+        "Raw bars can show one list on their website, a TV and a QR code"
+      ],
+      "screenshot": "/assets/portfolio/oyster-checkin.webp",
+      "sticker": "/assets/stickers/oyster-checkin.svg"
     }
   ]
 }
