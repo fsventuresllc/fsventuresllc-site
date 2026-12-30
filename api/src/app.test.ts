@@ -170,6 +170,8 @@ describe("CORS", () => {
     "https://www.loyaltynudge.com",
     "https://optimizemeeting.com",
     "https://www.optimizemeeting.com",
+    "https://exclusionalerts.com",
+    "https://www.exclusionalerts.com",
     "https://fsventuresllc.com",
     "https://www.fsventuresllc.com",
   ])("allows the preflight from %s", async (origin) => {
