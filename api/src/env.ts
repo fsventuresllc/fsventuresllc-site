@@ -25,7 +25,8 @@ const schema = z.object({
   // 28fba1a4-6f92-4ee5-88db-5ae20bc59e7d.
   WAITLIST_AUDIENCE_ID: optionalString(z.string().uuid()),
   // Secret key of the Cloudflare Turnstile widget "F&S waitlist (teaser pages)" (site key
-  // 0x4AAAAAAFbtrCIwCZhASyIy, domains fsventuresllc.com, loyaltynudge.com, optimizemeeting.com).
+  // 0x4AAAAAAFbtrCIwCZhASyIy, domains fsventuresllc.com, loyaltynudge.com, optimizemeeting.com,
+  // exclusionalerts.com).
   // Unlike the house apps, an unset secret does NOT skip verification: the endpoint refuses (503).
   TURNSTILE_SECRET_KEY: optionalString(z.string().min(1)),
   // Injected by Render; reported by GET /api/v1/health so deploy checks can prove the commit.

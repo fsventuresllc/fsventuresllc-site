@@ -9,12 +9,14 @@ describe("sources", () => {
   it("accepts only listed slugs", () => {
     expect(isSource("loyaltynudge")).toBe(true);
     expect(isSource("optimizemeeting")).toBe(true);
+    expect(isSource("practice-enrollment-watch")).toBe(true);
+    expect(propertyKeyFor("practice-enrollment-watch")).toBe("waitlist_practice_enrollment_watch_at");
     expect(isSource("LoyaltyNudge")).toBe(false);
     expect(isSource("")).toBe(false);
   });
 
   it("allows only https teaser and company-site origins, exactly", () => {
-    for (const o of ALLOWED_ORIGINS) expect(o).toMatch(/^https:\/\/(www\.)?(loyaltynudge|optimizemeeting|fsventuresllc)\.com$/);
+    for (const o of ALLOWED_ORIGINS) expect(o).toMatch(/^https:\/\/(www\.)?(loyaltynudge|optimizemeeting|exclusionalerts|fsventuresllc)\.com$/);
     expect(isAllowedOrigin("https://loyaltynudge.com/")).toBe(false);
     expect(isAllowedOrigin("*")).toBe(false);
   });

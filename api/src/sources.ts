@@ -10,6 +10,8 @@
 export const SOURCES = [
   "loyaltynudge",
   "optimizemeeting",
+  // pr-teaser: the trial list form on exclusionalerts.com.
+  "practice-enrollment-watch",
   // Used by the cs-waitlist exit check and any later smoke test; test contacts are deleted after.
   "waitlist-test",
 ] as const;
@@ -30,6 +32,8 @@ export const ALLOWED_ORIGINS: readonly string[] = [
   "https://www.loyaltynudge.com",
   "https://optimizemeeting.com",
   "https://www.optimizemeeting.com",
+  "https://exclusionalerts.com",
+  "https://www.exclusionalerts.com",
   "https://fsventuresllc.com",
   "https://www.fsventuresllc.com",
 ];
